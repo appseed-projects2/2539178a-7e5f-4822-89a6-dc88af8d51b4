@@ -3,9 +3,9 @@
   "version": "1.0.1",
   "private": true,
   "build": {
-      "yarn": "v14.0.0,v16.0.0,v18.0.0",
-      "npm": "v14.0.0,v16.0.0,v18.0.0"
-  },   
+    "yarn": "v14.0.0,v16.0.0,v18.0.0",
+    "npm": "v14.0.0,v16.0.0,v18.0.0"
+  },
   "dependencies": {
     "@chakra-ui/icons": "^1.1.5",
     "@chakra-ui/react": "1.8.8",
@@ -42,8 +42,8 @@
     "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test --passWithNoTests",
     "eject": "react-scripts eject",
     "predeploy": "npm run build",
